@@ -21,7 +21,7 @@ $${\color{green}-- "THAT \space DOCTOR \space AIN'T \space REAL, \space GET \spa
 
 <img width="1000" height="1000" alt="390 flankerndoctor_20260719200852" src="https://github.com/user-attachments/assets/7b3b98ec-0f42-4e1c-809f-74ce4ca37305" />
 
-🍏 $${\color{green}— THE \space GRN \space Flanker \space of the \space TF2 \space zone \space … heh }$$
+🍏 $${\color{green}— THE \space GRN \space Flanker \space of \space the \space TF2 \space zone \space … heh }$$
        
   (¬ᴗ´¬)
 
